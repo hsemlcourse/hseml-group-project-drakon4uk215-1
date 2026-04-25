@@ -1,0 +1,16 @@
+platform
+content_type
+content_category
+post_date
+language
+content_length
+content_description
+hashtags
+follower_count
+is_sponsored
+disclosure_type
+sponsor_category
+disclosure_location
+audience_age_distribution
+audience_gender_distribution
+audience_location

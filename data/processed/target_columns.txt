@@ -1,0 +1,3 @@
+likes
+shares
+comments_count
