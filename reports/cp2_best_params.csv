@@ -1,0 +1,3 @@
+model,best_params
+ridge_tuned_full_fe,"{'alpha': 100.0, 'validation_mae': 18.66077823704887}"
+random_forest_tuned_full_fe,"{'n_estimators': 20, 'max_depth': 6, 'min_samples_leaf': 5, 'validation_mae': 18.72712463761622}"

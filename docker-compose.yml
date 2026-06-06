@@ -1,0 +1,6 @@
+services:
+  ml_project:
+    build: .
+    volumes:
+      - .:/app
+    command: make all
